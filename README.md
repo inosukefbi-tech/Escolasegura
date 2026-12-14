@@ -1,0 +1,2 @@
+# Escolasegura
+Um repositório pessoal 
